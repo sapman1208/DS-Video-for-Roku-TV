@@ -114,7 +114,7 @@ def detect_synology_arch() -> str:
         except (OSError, subprocess.CalledProcessError):
             continue
         if value:
-            if value == "kvmx64",:
+            if value == "kvmx64":
                 return "x86_64"
             if value in {"amd64", "x86_64", "apollolake"}:
                 return "x86_64"
